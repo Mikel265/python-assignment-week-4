@@ -1,0 +1,4 @@
+Hello, my name is Michael.
+I am learning Python file handling.
+This is my input file for testing.
+
